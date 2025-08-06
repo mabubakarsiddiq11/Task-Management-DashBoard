@@ -1,0 +1,66 @@
+{
+  "todos": [
+    {
+      "id": 1,
+      "title": "Design system implementation",
+      "description": "Create reusable components library",
+      "completed": false,
+      "priority": "high",
+      "category": "development",
+      "tags": [
+        "react",
+        "ui",
+        "design"
+      ],
+      "dueDate": "2025-08-10",
+      "estimatedHours": 8,
+      "actualHours": 0,
+      "dependencies": [],
+      "subtasks": [
+        {
+          "id": 101,
+          "title": "Button components",
+          "completed": true
+        },
+        {
+          "id": 102,
+          "title": "Form components",
+          "completed": false
+        }
+      ],
+      "createdAt": "2025-08-05T10:30:00Z",
+      "updatedAt": "2025-08-05T10:30:00Z"
+    },
+    {
+      "id": "057b",
+      "title": "Checking",
+      "description": "sndvasvknsdvsdjvkasdvasdl",
+      "priority": "high",
+      "completed": true,
+      "dueDate": "2025-08-05"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Development",
+      "color": "#3B82F6",
+      "icon": "code"
+    },
+    {
+      "id": 2,
+      "name": "Design",
+      "color": "#8B5CF6",
+      "icon": "palette"
+    }
+  ],
+  "analytics": [
+    {
+      "date": "2025-08-05",
+      "completedTasks": 5,
+      "totalTasks": 8,
+      "productivityScore": 85,
+      "focusTimeMinutes": 240
+    }
+  ]
+}
