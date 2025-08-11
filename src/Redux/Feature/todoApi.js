@@ -1,7 +1,7 @@
 import { createApi, fetchBaseQuery } from "@reduxjs/toolkit/query/react";
 
-const todoSlice = createApi({
-    reducerPath: "todoSlice",
+const todoApi = createApi({
+    reducerPath: "todoApi",
     baseQuery: fetchBaseQuery({ baseUrl: "http://localhost:3000/" }),
   
   
@@ -22,5 +22,9 @@ const todoSlice = createApi({
 
     }),
   });
-  export default todoSlice;
-  export const { useGetTodosQuery, useAddTodoMutation } = todoSlice;
+  export default todoApi;
+  export const { useGetTodosQuery, useAddTodoMutation } = todoApi;
+
+
+
+

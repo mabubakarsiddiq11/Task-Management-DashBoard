@@ -1,7 +1,7 @@
 {
   "todos": [
     {
-      "id": 1,
+      "id": "1",
       "title": "Design system implementation",
       "description": "Create reusable components library",
       "completed": false,
@@ -38,17 +38,25 @@
       "priority": "high",
       "completed": true,
       "dueDate": "2025-08-05"
+    },
+    {
+      "id": "fa9f",
+      "title": "kjhhkhq",
+      "description": "jkhkhb",
+      "priority": "mhb",
+      "completed": true,
+      "dueDate": "0005-06-04"
     }
   ],
   "categories": [
     {
-      "id": 1,
+      "id": "1",
       "name": "Development",
       "color": "#3B82F6",
       "icon": "code"
     },
     {
-      "id": 2,
+      "id": "2",
       "name": "Design",
       "color": "#8B5CF6",
       "icon": "palette"
@@ -60,7 +68,8 @@
       "completedTasks": 5,
       "totalTasks": 8,
       "productivityScore": 85,
-      "focusTimeMinutes": 240
+      "focusTimeMinutes": 240,
+      "id": "fa4c"
     }
   ]
 }
